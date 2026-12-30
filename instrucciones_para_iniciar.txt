@@ -1,0 +1,57 @@
+====================================================================
+               GUÍA DE INSTALACIÓN Y EJECUCIÓN
+                    PROYECTO: TECH NINJA
+====================================================================
+
+Estimado Docente,
+
+Para ejecutar correctamente el videojuego "Tech Ninja" y habilitar 
+la interacción mediante Visión por Computadora / Webcam, siga los 
+siguientes pasos detallados.
+
+--------------------------------------------------------------------
+REQUISITOS PREVIOS
+--------------------------------------------------------------------
+1. Es REQUISITO OBLIGATORIO contar con Python instalado en su versión:
+   
+   >>> Python 3.11.9 <<<
+
+   * Nota importante: Al instalar Python, asegúrese de marcar la opción 
+     "Add Python to PATH" (Añadir Python al PATH) en el instalador.
+
+--------------------------------------------------------------------
+PASO A PASO PARA LA INSTALACIÓN Y EJECUCIÓN
+--------------------------------------------------------------------
+
+PASO 1: Instalación de Dependencias de la Webcam
+1. Navegue a la carpeta del proyecto en la siguiente ruta:
+   PROYECTO-NINJAS\proyecto_final_act\tech-ninja-corregido-(1)\
+
+2. Ejecute el archivo ejecutable de instalación:
+   - INSTALAR_WEBCAM.bat
+
+   (Este script instalará las librerías necesarias de Python como 
+   OpenCV, MediaPipe y las librerías para la detección por cámara).
+
+PASO 2: Inicializar el Servidor de la Cámara
+1. En la misma carpeta del proyecto:
+   PROYECTO-NINJAS\proyecto_final_act\tech-ninja-corregido-(1)\
+
+2. Ejecute el archivo:
+   - INICIAR_CAMARA.bat
+
+   (Se abrirá una ventana de consola indicando que el servidor de la 
+   cámara / IA está en ejecución y listo para detectar gestos/manos).
+   * Mantenga esta ventana abierta mientras juegue.
+
+PASO 3: Ejecución del Juego
+1. Una vez que la cámara esté iniciada correctamente, abra el proyecto 
+   en Godot Engine (o ejecute el ejecutable principal del juego).
+2. ¡Disfrute de la experiencia Tech Ninja!
+
+--------------------------------------------------------------------
+RESUMEN RÁPIDO DE ARCHIVOS A EJECUTAR:
+1. INSTALAR_WEBCAM.bat   (Solo la primera vez)
+2. INICIAR_CAMARA.bat    (Cada vez antes de jugar)
+3. Ejecutar Godot / Juego
+====================================================================

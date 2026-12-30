@@ -1,0 +1,55 @@
+# Godot 4+ / editor
+.godot/
+.nomedia
+.import/
+*.tmp
+~*.dll
+
+# Godot export / packaging (may contain signing data or local paths)
+export.cfg
+export_credentials.cfg
+export_presets.cfg
+*.pck
+*.exe
+*.apk
+*.aab
+*.zip
+
+# Imported translations (generated from CSV)
+*.translation
+
+# Mono / .NET (if ever enabled)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Python (webcam helper script)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+
+# Local secrets / credentials (none expected, but safe for a public repo)
+.env
+.env.*
+*.env
+*.secret
+*.key
+*.pem
+*.keystore
+*.jks
+credentials*.json
+secrets*.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/

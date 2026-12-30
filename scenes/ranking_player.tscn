@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dqrankingplayer02"]
+
+[ext_resource type="Script" uid="uid://brankingplayer02" path="res://scenes/ranking_player.gd" id="1_rk"]
+[ext_resource type="Texture2D" uid="uid://dkk5ufbmlv2y1" path="res://assets/tech_background.png" id="2_bg"]
+
+[node name="RankingPlayer" type="Control" unique_id=900200300]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rk")
+
+[node name="TechBackground" type="Sprite2D" parent="." unique_id=900200301]
+position = Vector2(574, 325.5)
+scale = Vector2(0.689, 0.69)
+texture = ExtResource("2_bg")
